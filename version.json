@@ -1,0 +1,7 @@
+{
+  "version": "0.7.1",
+  "notes": "检查更新改从公开发布仓库读取，国内走加速通道；修掉私有仓库读不到清单的问题。",
+  "apk": "https://ghproxy.net/https://github.com/sad13147/MediaDesk-release/releases/download/v0.7.1/MediaDesk.apk",
+  "page": "https://github.com/sad13147/MediaDesk-release/releases",
+  "min": ""
+}
