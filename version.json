@@ -1,6 +1,6 @@
 {
-  "version": "0.8.1",
-  "notes": "音源接口外置成可远端更新的配置表——哪个源改地址了，推一条 srcmap.json 就生效，不用重新装包。「我的」页新增「音源配置」可手动刷新。",
+  "version": "0.8.2",
+  "notes": "网易云能直接取直链了：不登录给 320K MP3，粘 cookie 后按会员权限给 FLAC；补上网易云搜索（12 条/次），歌单按 trackIds 补齐全部曲目，加「我的」页网易云登录卡片。",
   "apk": "https://gitee.com/sad13147/mediadesk-release/raw/master/apk/MediaDesk.apk",
   "page": "https://gitee.com/sad13147/mediadesk-release",
   "min": ""
