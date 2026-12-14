@@ -1,6 +1,6 @@
 {
-  "version": "0.8.0",
-  "notes": "下载完自动存进手机音乐库（Music/MediaDesk/歌手），卸载不丢、任何播放器都能扫到；启动时静默检查更新，有新版自动下载并弹出安装。",
+  "version": "0.8.1",
+  "notes": "音源接口外置成可远端更新的配置表——哪个源改地址了，推一条 srcmap.json 就生效，不用重新装包。「我的」页新增「音源配置」可手动刷新。",
   "apk": "https://gitee.com/sad13147/mediadesk-release/raw/master/apk/MediaDesk.apk",
   "page": "https://gitee.com/sad13147/mediadesk-release",
   "min": ""
