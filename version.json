@@ -1,6 +1,6 @@
 {
-  "version": "0.8.2",
-  "notes": "网易云能直接取直链了：不登录给 320K MP3，粘 cookie 后按会员权限给 FLAC；补上网易云搜索（12 条/次），歌单按 trackIds 补齐全部曲目，加「我的」页网易云登录卡片。",
+  "version": "0.8.3",
+  "notes": "修好「下载完只剩歌词」：入库前先确认公共副本真的写成功，再删私有副本；Android 11+ 拿不到文件路径时不再误删音频，也不会无限重试。保存位置改成显示真实落点，「清空已完成」加了确认。",
   "apk": "https://gitee.com/sad13147/mediadesk-release/raw/master/apk/MediaDesk.apk",
   "page": "https://gitee.com/sad13147/mediadesk-release",
   "min": ""
