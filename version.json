@@ -1,6 +1,6 @@
 {
-  "version": "0.7.2",
-  "notes": "检查更新改走 Gitee 发布仓库，国内直连最快；GitHub 加速通道作为兜底。",
+  "version": "0.8.0",
+  "notes": "下载完自动存进手机音乐库（Music/MediaDesk/歌手），卸载不丢、任何播放器都能扫到；启动时静默检查更新，有新版自动下载并弹出安装。",
   "apk": "https://gitee.com/sad13147/mediadesk-release/raw/master/apk/MediaDesk.apk",
   "page": "https://gitee.com/sad13147/mediadesk-release",
   "min": ""
