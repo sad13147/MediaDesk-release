@@ -3,5 +3,11 @@
   "notes": "修好「下载完只剩歌词」：入库前先确认公共副本真的写成功，再删私有副本；Android 11+ 拿不到文件路径时不再误删音频，也不会无限重试。保存位置改成显示真实落点，「清空已完成」加了确认。",
   "apk": "https://gitee.com/sad13147/mediadesk-release/raw/master/apk/MediaDesk.apk",
   "page": "https://gitee.com/sad13147/mediadesk-release",
-  "min": ""
+  "min": "",
+  "desktop": {
+    "version": "0.9.0",
+    "notes": "桌面端首个与手机端同仓库的版本：下载地址、音源表、更新清单与安卓统一。",
+    "exe": "https://gitee.com/sad13147/mediadesk-release/raw/master/desktop/MediaDesk.exe",
+    "page": "https://gitee.com/sad13147/mediadesk-release"
+  }
 }
