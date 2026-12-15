@@ -1,13 +1,13 @@
 {
-  "version": "0.9.01",
-  "notes": "版本号与桌面端统一为 0.9.01。修掉「登录了网易云，曲目却还标着跨源匹配」：曲目标签现在按登录状态和会员属性显示（网易云 直链 / 网易云·会员曲 / 会员曲·跨源匹配）；大歌单按 trackIds 补全，不再只导入前一部分。",
+  "version": "0.9.02",
+  "notes": "内核合并为一份共享代码（core/），两端同源：桌面端拿到汽水/音源表/歌单补取等手机端能力，手机端拿到解析缓存、队列重试强制刷新、换源三源并发按时长排序、搜索按源限时、网易云跨源标签与歌词回填。",
   "apk": "https://gitee.com/sad13147/mediadesk-release/raw/master/apk/MediaDesk.apk",
   "page": "https://gitee.com/sad13147/mediadesk-release",
   "min": "",
   "desktop": {
-    "version": "0.9.01",
-    "notes": "网易云登录后直连网易云取流（FLAC/320K + 歌词），不再一律跨源匹配；解析结果加短时缓存、换源候选三源并发并按时长排序、每个候选单独限时；搜索结果新增网易云源。",
-    "zip": "https://gitee.com/sad13147/mediadesk-release/raw/master/desktop/MediaDesk-0.9.01-win64.zip",
+    "version": "0.9.02",
+    "notes": "桌面端音乐内核改为与安卓共用 mediadesk/core（internal/music 只剩播放器/登录窗口薄壳）：搜索与解析行为与手机端完全一致，含解析缓存、三源并发换源、按源限时、网易云跨源标签；后续两端统一更新。",
+    "zip": "https://gitee.com/sad13147/mediadesk-release/raw/master/desktop/MediaDesk-0.9.02-win64.zip",
     "page": "https://gitee.com/sad13147/mediadesk-release"
   }
 }
