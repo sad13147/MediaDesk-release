@@ -1,6 +1,6 @@
 {
-  "version": "0.8.3",
-  "notes": "修好「下载完只剩歌词」：入库前先确认公共副本真的写成功，再删私有副本；Android 11+ 拿不到文件路径时不再误删音频，也不会无限重试。保存位置改成显示真实落点，「清空已完成」加了确认。",
+  "version": "0.9.01",
+  "notes": "版本号与桌面端统一为 0.9.01。修掉「登录了网易云，曲目却还标着跨源匹配」：曲目标签现在按登录状态和会员属性显示（网易云 直链 / 网易云·会员曲 / 会员曲·跨源匹配）；大歌单按 trackIds 补全，不再只导入前一部分。",
   "apk": "https://gitee.com/sad13147/mediadesk-release/raw/master/apk/MediaDesk.apk",
   "page": "https://gitee.com/sad13147/mediadesk-release",
   "min": "",
