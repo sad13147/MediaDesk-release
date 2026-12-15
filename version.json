@@ -5,9 +5,9 @@
   "page": "https://gitee.com/sad13147/mediadesk-release",
   "min": "",
   "desktop": {
-    "version": "0.9.0",
-    "notes": "桌面端首个与手机端同仓库的版本：下载地址、音源表、更新清单与安卓统一。",
-    "zip": "https://gitee.com/sad13147/mediadesk-release/raw/master/desktop/MediaDesk-0.9.0-win64.zip",
+    "version": "0.9.01",
+    "notes": "网易云登录后直连网易云取流（FLAC/320K + 歌词），不再一律跨源匹配；解析结果加短时缓存、换源候选三源并发并按时长排序、每个候选单独限时；搜索结果新增网易云源。",
+    "zip": "https://gitee.com/sad13147/mediadesk-release/raw/master/desktop/MediaDesk-0.9.01-win64.zip",
     "page": "https://gitee.com/sad13147/mediadesk-release"
   }
 }

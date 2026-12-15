@@ -7,7 +7,7 @@
 | 平台 | 直链 |
 | --- | --- |
 | Android | `https://gitee.com/sad13147/mediadesk-release/raw/master/apk/MediaDesk.apk` |
-| Windows | `https://gitee.com/sad13147/mediadesk-release/raw/master/desktop/MediaDesk-0.9.0-win64.zip` |
+| Windows | `https://gitee.com/sad13147/mediadesk-release/raw/master/desktop/MediaDesk-0.9.01-win64.zip` |
 
 Windows 包是 zip（解压双击 `MediaDesk.exe` 即用）：Gitee 的 raw 直链对超过 10 MB 的文件一律 403，16 MB 的裸 exe 传上去也下不动，压成 6.8 MB 的 zip 才能和安卓包放在同一个仓库、同一个域名下。
 
@@ -18,7 +18,7 @@ GitHub 镜像（Gitee 打不开时用，内容同源）：
 ## 文件
 
 - `apk/MediaDesk.apk` —— 安卓当前版本安装包（正式签名，证书 `CN=MediaDesk`，可覆盖安装升级）
-- `desktop/MediaDesk-0.9.0-win64.zip` —— 桌面端当前版本（zip 里是 `MediaDesk.exe`，免安装，双击运行）
+- `desktop/MediaDesk-0.9.01-win64.zip` —— 桌面端当前版本（zip 里是 `MediaDesk.exe`，免安装，双击运行）
 - `version.json` —— 两端共用的更新清单：顶层是安卓字段（App「检查更新」读 `version` / `apk` / `page`），`desktop` 是桌面字段
 - `srcmap.json` —— 音源表（App 启动时拉取，带签名校验，私钥不在仓库里）
 - `apk/archive/` —— 历史安装包留档
