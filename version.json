@@ -1,13 +1,13 @@
 {
-  "version": "0.9.02",
-  "notes": "内核合并为一份共享代码（core/），两端同源：桌面端拿到汽水/音源表/歌单补取等手机端能力，手机端拿到解析缓存、队列重试强制刷新、换源三源并发按时长排序、搜索按源限时、网易云跨源标签与歌词回填。",
+  "version": "0.9.03",
+  "notes": "汽水音乐升级为完整音源：新增公开目录搜索（独立频道 + 六源聚合里同时出现），歌单链接与单曲链接都能导入；免费曲目直接拿汽水原音 m4a（约 132K，带歌词），会员曲目自动换源找整首。封面、时长、会员标记齐全，与网易云/QQ 同等级。",
   "apk": "https://gitee.com/sad13147/mediadesk-release/raw/master/apk/MediaDesk.apk",
   "page": "https://gitee.com/sad13147/mediadesk-release",
   "min": "",
   "desktop": {
-    "version": "0.9.02",
-    "notes": "桌面端音乐内核改为与安卓共用 mediadesk/core（internal/music 只剩播放器/登录窗口薄壳）：搜索与解析行为与手机端完全一致，含解析缓存、三源并发换源、按源限时、网易云跨源标签；后续两端统一更新。",
-    "zip": "https://gitee.com/sad13147/mediadesk-release/raw/master/desktop/MediaDesk-0.9.02-win64.zip",
+    "version": "0.9.03",
+    "notes": "和手机端同一份内核算出的汽水能力：搜索频道、聚合结果里的汽水分段、歌单/单曲链接导入、原音下载。桌面端搜索栏与歌单页都加了汽水入口。",
+    "zip": "https://gitee.com/sad13147/mediadesk-release/raw/master/desktop/MediaDesk-0.9.03-win64.zip",
     "page": "https://gitee.com/sad13147/mediadesk-release"
   }
 }

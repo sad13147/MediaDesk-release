@@ -26,8 +26,9 @@
     "qq.search": "https://c.y.qq.com/soso/fcgi-bin/client_search_cp",
     "qq.stream": "https://ws.stream.qqmusic.qq.com/",
     "soda.playlist": "https://api.qishui.com/luna/pc/playlist/detail?%s",
+    "soda.search": "https://api-vehicle.volcengine.com/v2/search/type?keyword=%s\u0026search_type=music\u0026limit=%d\u0026real_offset=0\u0026search_source=qishui",
     "soda.share": "https://music.douyin.com/qishui/share/playlist?playlist_id=%s",
     "soda.track": "https://music.douyin.com/qishui/share/track?track_id=%s"
   },
-  "sig": "Wn4rgnxlLTTlGrsuPFBehWY3gH35TY5AUIONneHb57QAxQW0Z0QkeR6KlWAiLQGbfkN2qbRy175/KDVch6upBA=="
+  "sig": "NC4aGkUX6VCGEwhCgWzXb3Zc4fdoeS1MuTV6njNEs2sQJv2p7ok82UR03hFRbMjoJ0dwHSHtK3iyov5OgYkjCQ=="
 }
