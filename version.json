@@ -1,11 +1,11 @@
 {
-  "version": "1.0.1",
-  "notes": "MediaDesk 1.0.1：修复抖音扫码登录窗口弹出浏览器\"不受支持的命令行标志\"提示条的问题（移除 AutomationControlled / no-sandbox 启动参数，登录与抓主页功能不变）。仅 Windows 桌面版。",
+  "version": "1.0.2",
+  "notes": "MediaDesk 1.0.2：修复抖音扫码登录窗口看不到登录页的问题——之前窗口会多开一个空白标签页并盖在抖音页前面，看起来像打不开/登录不上；现在直接连接到抖音登录页所在标签，并优先用 Chrome 打开（避免 Edge 新配置的同步提示）。二维码需等约 10–20 秒加载，也可用验证码/密码登录。",
   "page": "https://gitee.com/sad13147/mediadesk-release",
   "desktop": {
-    "version": "1.0.1",
-    "notes": "修复抖音扫码登录窗口弹出浏览器警告提示条的问题（去掉 AutomationControlled / no-sandbox 标志）；其它功能同 1.0.0。",
-    "zip": "https://gitee.com/sad13147/mediadesk-release/raw/master/desktop/MediaDesk-1.0.1-win64.zip",
+    "version": "1.0.2",
+    "notes": "修复抖音登录窗口空白标签遮挡登录页；优先 Chrome；提示等待二维码加载。",
+    "zip": "https://gitee.com/sad13147/mediadesk-release/raw/master/desktop/MediaDesk-1.0.2-win64.zip",
     "page": "https://gitee.com/sad13147/mediadesk-release"
   }
 }
