@@ -1,11 +1,11 @@
 {
-  "version": "1.0.0",
-  "notes": "MediaDesk 1.0.0 桌面版：纯视频下载器。彻底移除音乐、安卓端、字幕转写/文案清洗/音频提取；修复作者主页只加载首屏的问题，主页内容改为流式分页加载（可一直翻到全部作品，B站/抖音均已验证）；新增批量链接解析、下载队列并发 1–4、画质选择（最高/1080P/720P/480P）、实时进度与速度、失败自动重试一次、任务重试/移除/定位文件。",
+  "version": "1.0.1",
+  "notes": "MediaDesk 1.0.1：修复抖音扫码登录窗口弹出浏览器\"不受支持的命令行标志\"提示条的问题（移除 AutomationControlled / no-sandbox 启动参数，登录与抓主页功能不变）。仅 Windows 桌面版。",
   "page": "https://gitee.com/sad13147/mediadesk-release",
   "desktop": {
-    "version": "1.0.0",
-    "notes": "仅 Windows 桌面版（免安装 zip）。抖音作者主页不登录只放出约 18 条，软件工具栏里有「抖音登录」按钮：弹窗扫码后 cookie 存本机，抓主页列表时自动注入，可一直翻页到全部作品。",
-    "zip": "https://gitee.com/sad13147/mediadesk-release/raw/master/desktop/MediaDesk-1.0.0-win64.zip",
+    "version": "1.0.1",
+    "notes": "修复抖音扫码登录窗口弹出浏览器警告提示条的问题（去掉 AutomationControlled / no-sandbox 标志）；其它功能同 1.0.0。",
+    "zip": "https://gitee.com/sad13147/mediadesk-release/raw/master/desktop/MediaDesk-1.0.1-win64.zip",
     "page": "https://gitee.com/sad13147/mediadesk-release"
   }
 }
