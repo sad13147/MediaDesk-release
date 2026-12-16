@@ -1,55 +1,45 @@
 # MediaDesk 发布仓库
 
-桌面端和安卓端**共用的唯一下载地址**。源码在 `sad13147/MediaDesk`（两端已合并成一个仓库，内核只有一份 `core/`）。
+Windows 桌面版视频下载器 **MediaDesk** 的唯一下载地址。源码在 `sad13147/MediaDesk`。
 
-当前版本：**两端都是 0.9.03**（安卓 `versionCode 16`，桌面 `MediaDesk.exe` 内嵌 `0.9.03`）。
+当前版本：**1.0.0（仅桌面端）**。1.0.0 起不再提供安卓包与音源表，仓库里只有桌面版。
 
 ## 下载
 
 | 平台 | 直链 |
 | --- | --- |
-| Android | `https://gitee.com/sad13147/mediadesk-release/raw/master/apk/MediaDesk.apk` |
-| Windows | `https://gitee.com/sad13147/mediadesk-release/raw/master/desktop/MediaDesk-0.9.03-win64.zip` |
+| Windows | `https://gitee.com/sad13147/mediadesk-release/raw/master/desktop/MediaDesk-1.0.0-win64.zip` |
 
-Windows 包是 zip（解压双击 `MediaDesk.exe` 即用）：Gitee 的 raw 直链对超过 10 MB 的文件一律 403，16 MB 的裸 exe 传上去也下不动，压成 6.9 MB 的 zip 才能和安卓包放在同一个仓库、同一个域名下。
+Windows 包是免安装 zip，解压双击 `MediaDesk.exe` 即用（Gitee raw 对超过 10 MB 的文件一律 403，所以用 zip 分发）。
 
 GitHub 镜像（Gitee 打不开时用，内容同源）：
-`https://raw.githubusercontent.com/sad13147/MediaDesk-release/main/apk/MediaDesk.apk`、
-`.../main/desktop/MediaDesk-0.9.03-win64.zip`；需要代理时前面套 `https://ghproxy.net/`。
+`https://raw.githubusercontent.com/sad13147/MediaDesk-release/main/desktop/MediaDesk-1.0.0-win64.zip`；需要代理时前面套 `https://ghproxy.net/`。
 
-## 0.9.03 更新了什么
+## 1.0.0 更新了什么
 
-**汽水音乐从"只认链接"升级成和网易云/QQ 同等级的音源**：
+MediaDesk 从"视频归档 + 音乐 + 字幕转写"改成**纯视频下载器**：
 
-- 搜索：新增汽水公开目录搜索，既能单独搜（搜索栏的"汽水"频道），也会出现在六源聚合结果里（波点·酷我·咪咕·QQ·网易云·汽水并行）
-- 导入：汽水歌单链接、汽水单曲分享链接都能直接导入，单曲链接会生成"一条歌的歌单"
-- 下载：免费曲目直接拿汽水原音（约 132K AAC / `.m4a`，带逐句歌词），会员曲目只有 60 秒片段时自动换源找整首
-- 元数据：封面、时长、会员标记（`汽水·会员曲`）齐全，和别的源一样显示
+- 彻底删除：音乐相关全部内容、安卓端、字幕 / 转写 / 文案清洗 / 音频提取
+- 修复"作者主页内容加载不全"：主页列表改为流式分页加载，边翻页边显示，可一直加载到全部作品（B站已实测通过；抖音匿名只放出约 18 条，点工具栏「抖音登录」扫码后可继续翻页）
+- 新增批量链接页：一行一链，逐个解析，失败单独列出
+- 下载队列重做：并发 1–4、画质选择（最高/1080P/720P/480P）、实时进度与速度、失败自动重试一次、重试 / 移除 / 定位文件
+- 抖音登录：工具栏「抖音登录」扫码，cookie 存本机，主页列表自动带上登录态
 
 ## 文件
 
 | 路径 | 说明 |
 | --- | --- |
-| `apk/MediaDesk.apk` | 安卓当前版本，正式签名 `CN=MediaDesk`（SHA-256 `306CA09D…55654`），可覆盖安装升级 |
-| `desktop/MediaDesk-0.9.03-win64.zip` | 桌面端当前版本，免安装 |
-| `version.json` | 两端共用清单：顶层是安卓字段（`version` / `apk` / `page`），`desktop` 是桌面字段 |
-| `srcmap.json` | 音源表（0.9.03 起 28 条，含 `soda.search`），App 启动时拉取并验签，私钥不在仓库里 |
-| `apk/archive/` | 历史安卓包（0.8.3×2、0.9.01、0.9.02） |
-| `desktop/archive/` | 历史桌面包（0.9.0、0.9.01、0.9.02） |
+| `desktop/MediaDesk-1.0.0-win64.zip` | 桌面端当前版本，免安装 |
+| `version.json` | 版本清单（`version` / `notes` / `desktop.version` / `desktop.zip`） |
 
 ## 发新版
 
-1. 源码仓库出包：桌面 `build.ps1`；安卓取 CI 产物 `MediaDesk-apk`（Actions → 运行详情 → Artifacts）
-2. 覆盖 `apk/MediaDesk.apk` / `desktop/MediaDesk-<版本>-win64.zip`，旧包挪进对应 `archive/`
-3. 改 `version.json`：顶层安卓字段 + `desktop.version` / `desktop.zip`
+1. 源码仓库出包：`pwsh -NoProfile -File .\build.ps1`
+2. 把新的 `MediaDesk.exe` 放进新目录压成 `desktop/MediaDesk-<版本>-win64.zip`，删除旧 zip
+3. 改 `version.json`（`version`、`notes`、`desktop.version`、`desktop.zip`）
 4. **两条远端都要推**：Gitee `master`（主下载地址）和 GitHub `main`（镜像）
 
 ```bash
 git push origin master   # gitee
 git push gh main         # github
 ```
-
-## 校验
-
-- 安卓：`apksigner verify --print-certs apk/MediaDesk.apk`，证书主体应为 `CN=MediaDesk, O=MediaDesk, C=CN`
-- 桌面：`MediaDesk.exe` 标题栏与启动日志第一行打印版本号 + 提交号，与源码仓库 HEAD 对得上
