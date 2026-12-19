@@ -1,11 +1,11 @@
 {
-  "version": "1.0.2",
-  "notes": "MediaDesk 1.0.2：修复抖音扫码登录窗口看不到登录页的问题——之前窗口会多开一个空白标签页并盖在抖音页前面，看起来像打不开/登录不上；现在直接连接到抖音登录页所在标签，并优先用 Chrome 打开（避免 Edge 新配置的同步提示）。二维码需等约 10–20 秒加载，也可用验证码/密码登录。",
+  "version": "1.0.3",
+  "notes": "MediaDesk 1.0.3：新增「5. 历史记录」页——每次下载（完成/跳过/失败）自动记录时间、平台、作者、标题、类型、画质、大小、保存路径和链接；支持搜索（标题/作者/平台/链接/路径，多关键词空格分隔）、按类型/状态/平台筛选、打开/定位文件、复制链接、重新下载、删单条、清空历史；支持把当前筛选结果导出 CSV。新增「账号管理」弹窗：集中查看/更新/退出 B站与抖音登录态，并可导出账号数据 CSV（不含 cookie 内容）。",
   "page": "https://gitee.com/sad13147/mediadesk-release",
   "desktop": {
-    "version": "1.0.2",
-    "notes": "修复抖音登录窗口空白标签遮挡登录页；优先 Chrome；提示等待二维码加载。",
-    "zip": "https://gitee.com/sad13147/mediadesk-release/raw/master/desktop/MediaDesk-1.0.2-win64.zip",
+    "version": "1.0.3",
+    "notes": "新增历史记录页（带搜索、筛选、导出 CSV、重新下载）与账号管理弹窗（账号数据导出 CSV）。",
+    "zip": "https://gitee.com/sad13147/mediadesk-release/raw/master/desktop/MediaDesk-1.0.3-win64.zip",
     "page": "https://gitee.com/sad13147/mediadesk-release"
   }
 }
