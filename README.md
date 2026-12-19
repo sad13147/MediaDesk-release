@@ -2,18 +2,25 @@
 
 Windows 桌面版视频下载器 **MediaDesk** 的唯一下载地址。源码在 `sad13147/MediaDesk`。
 
-当前版本：**1.0.5（仅桌面端）**。1.0.0 起不再提供安卓包与音源表，仓库里只有桌面版。
+当前版本：**1.0.6（仅桌面端）**。1.0.0 起不再提供安卓包与音源表，仓库里只有桌面版。
 
 ## 下载
 
 | 平台 | 直链 |
 | --- | --- |
-| Windows | `https://gitee.com/sad13147/mediadesk-release/raw/master/desktop/MediaDesk-1.0.5-win64.zip` |
+| Windows | `https://gitee.com/sad13147/mediadesk-release/raw/master/desktop/MediaDesk-1.0.6-win64.zip` |
 
 Windows 包是免安装 zip，解压双击 `MediaDesk.exe` 即用（Gitee raw 对超过 10 MB 的文件一律 403，所以用 zip 分发）。
 
 GitHub 镜像（Gitee 打不开时用，内容同源）：
-`https://raw.githubusercontent.com/sad13147/MediaDesk-release/main/desktop/MediaDesk-1.0.5-win64.zip`；需要代理时前面套 `https://ghproxy.net/`。
+`https://raw.githubusercontent.com/sad13147/MediaDesk-release/main/desktop/MediaDesk-1.0.6-win64.zip`；需要代理时前面套 `https://ghproxy.net/`。
+
+## 1.0.6 更新了什么
+
+- **主页浏览历史（新增）**：历史记录页顶部可切换「下载历史 / 主页浏览历史」。自动记录看过、加载过的博主主页（成功、失败、只看缓存都记），显示平台、博主、ID、查看次数、已加载作品数、最近查看/抓取时间、抓取状态与失败原因；支持搜索博主/ID/链接、今天/近 7 天/近 30 天时间筛选、平台筛选、一键载入缓存或去抓取、重新加载、复制链接、删除/清空、导出 CSV。
+- **主页批量快捷入口**：顶部新增「看过的主页」行，最近查看过的博主可一键载入缓存，或跳到全部主页历史。
+- **账号与解析数据（改版）**：账号弹窗不再以本机登录账号（自己）的数据为主，改为展示**解析出来的博主账号**公开数据——解析过的作品和加载过的主页里的博主自动登记，展示获赞、粉丝、关注、作品、播放、喜欢、收藏、稍后再看等指标，以及平台号、主页 ID、UID、主页链接、来源和更新时间；支持后台刷新、单行刷新与导出「解析账号 CSV」（只含公开数据和主页链接，不含 cookie）。
+- **本机登录态**：只保留 B站/抖音 登录、更新、退出与清除登录态，不在弹窗展示或导出本人获赞粉丝等数据。
 
 ## 1.0.5 更新了什么
 
@@ -29,7 +36,7 @@ GitHub 镜像（Gitee 打不开时用，内容同源）：
 
 | 路径 | 说明 |
 | --- | --- |
-| `desktop/MediaDesk-1.0.5-win64.zip` | 桌面端当前版本，免安装 |
+| `desktop/MediaDesk-1.0.6-win64.zip` | 桌面端当前版本，免安装 |
 | `version.json` | 版本清单（`version` / `notes` / `desktop.version` / `desktop.zip`） |
 
 ## 发新版
