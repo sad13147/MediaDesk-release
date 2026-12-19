@@ -1,11 +1,11 @@
 {
-  "version": "1.0.3",
-  "notes": "MediaDesk 1.0.3：新增「5. 历史记录」页——每次下载（完成/跳过/失败）自动记录时间、平台、作者、标题、类型、画质、大小、保存路径和链接；支持搜索（标题/作者/平台/链接/路径，多关键词空格分隔）、按类型/状态/平台筛选、打开/定位文件、复制链接、重新下载、删单条、清空历史；支持把当前筛选结果导出 CSV。新增「账号管理」弹窗：集中查看/更新/退出 B站与抖音登录态，并可导出账号数据 CSV（不含 cookie 内容）。",
+  "version": "1.0.4",
+  "notes": "MediaDesk 1.0.4：历史记录页新增「按博主分类」左栏——按博主汇总记录数（多的排前），点击即可只看某个博主的下载，支持「全部博主」与未识别作者的「未知博主」，并随搜索/类型/失败/平台筛选和清空历史联动；导出 CSV 同样遵循当前博主筛选。其余包含 1.0.3 的历史记录搜索/筛选/CSV、账号数据管理弹窗与账号 CSV 导出。",
   "page": "https://gitee.com/sad13147/mediadesk-release",
   "desktop": {
-    "version": "1.0.3",
-    "notes": "新增历史记录页（带搜索、筛选、导出 CSV、重新下载）与账号管理弹窗（账号数据导出 CSV）。",
-    "zip": "https://gitee.com/sad13147/mediadesk-release/raw/master/desktop/MediaDesk-1.0.3-win64.zip",
+    "version": "1.0.4",
+    "notes": "历史记录页新增按博主分类筛选（左栏博主列表+数量，支持全部/未知博主，联动搜索筛选与 CSV 导出）。",
+    "zip": "https://gitee.com/sad13147/mediadesk-release/raw/master/desktop/MediaDesk-1.0.4-win64.zip",
     "page": "https://gitee.com/sad13147/mediadesk-release"
   }
 }
